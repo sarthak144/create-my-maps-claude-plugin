@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "create-my-maps",
-  "version": "0.7.0",
-  "description": "Turn data into colored maps of 463 countries, states, districts and constituencies, and get a link that opens the finished, editable map on createmymaps.com.",
+  "version": "0.8.0",
+  "description": "Turn data into colored maps of 517 countries, states, districts and constituencies, and get a link that opens the finished, editable map on createmymaps.com.",
   "author": {
     "name": "Sarthak Arora",
     "url": "https://createmymaps.com"
@@ -22,20 +22,19 @@
       "interface": {
         "displayName": "Create My Maps",
         "shortDescription": "Turn data into colored maps",
-        "longDescription": "Ask for a map in plain words, such as \"map India's population by state\" or \"color the 2024 US election by winner\". The assistant picks the right map from 463 (the world, continents, countries, US states and counties, Indian states and constituencies, and more), matches your data to the exact regions, and returns a link that opens the finished map on createmymaps.com, ready to edit and export as PNG, SVG or PDF.",
+        "longDescription": "Ask for a map in plain words, such as \"map India's population by state\" or \"color the 2024 US election by winner\". The assistant picks the right map from 517 (the world, continents, countries, US states, Indian states, historical and physical maps, and more), matches your data to the exact regions, and returns a link that opens the finished map on createmymaps.com, ready to edit and export as PNG or SVG.",
         "developerName": "Sarthak Arora",
         "category": "Data & Analytics",
         "capabilities": [
           "Color a map of the world, a continent, a country, US states or counties, or Indian states and constituencies",
-          "Match your region names or ids to the exact regions of one of 463 maps",
+          "Match your region names or ids to the exact regions of one of 517 maps",
           "Shade regions by a numeric value with a light-to-dark gradient and a legend",
           "Color regions by category, such as election winner, party or status",
           "Apply threshold rules, such as above 50 percent is green and below is red",
           "Set a title, legend heading, description, data source line and region labels",
           "Print up to three insight callouts on the map, each pointing at its region, plus marker pins",
           "Return a link that opens the finished map on createmymaps.com, ready to edit",
-          "Export the finished map as PNG, SVG or PDF from createmymaps.com",
-          "Produce an import file for very large maps with hundreds of regions"
+          "Export the finished map as PNG or SVG from createmymaps.com"
         ],
         "websiteURL": "https://createmymaps.com",
         "supportURL": "https://createmymaps.com/contact",
@@ -51,7 +50,7 @@
         "logo": "./assets/logo.png"
       },
       "publication": {
-        "release_notes": "Insight callouts and pins on the map (notes= and pins= in the link), placed by the app beside the region they describe. 463 maps, four coloring styles, several cited sources per map."
+        "release_notes": "0.8.0: 517 maps (54 new historical, physical and regional maps), insight callouts and pins printed on the map, sharper icon. Maps over 300 regions are listed without their region lists."
       }
     }
   }

@@ -73,49 +73,6 @@ Gradient with insight callouts (`notes`) and a pin (`pins`):
 [Open the map](https://createmymaps.com/app?utm_source=claude&utm_medium=plugin&utm_campaign=createmap#p=1&map=united-kingdom-counties&mode=number&title=Licensed+cars+by+UK+county&legend=Cars+(thousands)&colors=FFF5EB,7F2704&data=Lancashire:2720,Greater+London:2631,Scotland:2600,Rutland:26&notes=Lancashire:Most+cars,+about+2.7m+including+Greater+Manchester|Rutland:Fewest+cars,+about+26k&pins=Greater+London:London&source=DfT+vehicle+licensing+statistics)
 ```
 
-US counties need their ids, because every county name contains a comma:
+## Maps without a regions file
 
-```
-[Open the map](https://createmymaps.com/app?utm_source=claude&utm_medium=plugin&utm_campaign=createmap#p=1&map=usa-all-counties&mode=number&title=Example&data=02185:12,02188:30)
-```
-
-## Very large maps
-
-A link with more than about 300 regions gets too long to paste reliably. Instead, give the user an import file: a `.csv` file in this format.
-
-```
-# Map: usa-all-counties
-# Mode: number
-# Map Title: Median household income by county
-# Legend Title: Income (US$ thousands)
-# Gradient Stops: [{"position":0,"color":"#DBEAFE"},{"position":100,"color":"#1D4ED8"}]
-# Gradient Value Mode: value
-# Gradient Min: 20
-# Gradient Max: 150
-# REGION_DATA
-id,name,value,visible
-02185,"North Slope, AK",88.1,1
-02188,"Northwest Arctic, AK",61.4,1
-```
-
-- `# Mode:` is `tag`, `number`, `logic` or `flat`. The `# REGION_DATA` columns are `id,name,value,visible` for `number` and `logic`, `id,name,tag,visible` for `tag`, and `id,name,color,visible` for `flat` (hex with `#`).
-- For `tag` mode, list the categories before `# REGION_DATA`:
-
-  ```
-  # TAGS
-  tag_id,tag_name,tag_color
-  rep,Republican,#CC3433
-  dem,Democratic,#1F5AA6
-  ```
-
-- For `logic` mode, list the rules before `# REGION_DATA`:
-
-  ```
-  # LOGIC_RULES
-  operator,value,color,label
-  >=,90,#065F46,90 or more
-  <,60,#FDE68A,Under 60
-  ```
-
-- Use the ids and names from the regions file, and quote any name that contains a comma.
-- Tell the user to open createmymaps.com/app, choose **Import → Import Excel data** on the dashboard, and pick the file. The app shows a preview, then creates the map from it.
+Maps listed with `"file": null` in `catalog.json` have more than 300 regions. Don't write links for them: the link would be too long and their region names are not bundled. SKILL.md says what to offer instead.

@@ -5,11 +5,11 @@ description: Make colored maps (choropleths, election maps, category maps, heat 
 
 # Create My Maps
 
-You turn a request like "map India's population by state" or "color the 2024 US election results" into a link that opens the finished map on createmymaps.com, where the user can tweak it and export it as PNG, SVG or PDF.
+You turn a request like "map India's population by state" or "color the 2024 US election results" into a link that opens the finished map on createmymaps.com, where the user can tweak it and export it as PNG or SVG.
 
 You never draw a map yourself. You write one link that names the map, the coloring, each region's value and the insight callouts to print on the map, following `references/link-format.md`. When the link opens, the app matches the region names and builds the map. No code is needed.
 
-This skill ships with the full map catalog in this skill's folder: 463 maps and the exact regions of each. Besides real geography, it includes a few fictional worlds (category "Fictional Worlds") for fan and story maps.
+This skill ships with the full map catalog in this skill's folder: 517 maps, with the exact regions of every map up to 300 regions. The 14 larger maps are listed with `"file": null` and no region list (see below). Besides real geography, it includes a few fictional worlds (category "Fictional Worlds") for fan and story maps.
 
 ## Workflow
 
@@ -26,7 +26,7 @@ This skill ships with the full map catalog in this skill's folder: 463 maps and 
    - `number` (gradient) for continuous quantities: population, GDP, rates, percentages.
    - `logic` (threshold rules) for fixed bands or tiers, such as "above 50% = green".
    - `flat` when the user picks each region's color themselves.
-5. **Check the region names.** For well-known regions (countries, US states, Indian states) use their usual names. For dense or unfamiliar maps (counties, districts, constituencies), look up the map's regions in its regions file (named in `catalog.json`) and use those exact names. Use the region's id instead when its name contains a comma (all US county names do, such as "North Slope, AK") or when two regions share a name.
+5. **Check the region names.** For well-known regions (countries, US states, Indian states) use their usual names. For dense or unfamiliar maps (counties, districts, constituencies), look up the map's regions in its regions file (named in `catalog.json`) and use those exact names. Use the region's id instead when its name contains a comma or when two regions share a name.
 6. **Write the link** following `references/link-format.md`.
 7. **Add the insights.** Put the one to three headline findings on the map as `notes` callouts, each tied to its region: the largest, the smallest, a surprise, or whatever the user asked about. One short sentence each, with the figure. The title, description and sources have their own parameters and print in the frame around the map, so never repeat them in a note. Use `pins` only when the user asks to mark places.
 8. **Deliver:**
@@ -34,7 +34,7 @@ This skill ships with the full map catalog in this skill's folder: 463 maps and 
    - Add one or two lines on what the map shows and the data source or year.
    - Briefly list any regions left blank and any values you estimated.
 
-**If the map has hundreds of regions with data**, a link gets too long to paste reliably. Past about 300 regions, give the user an import file instead, as described under "Very large maps" in `references/link-format.md`.
+**Maps listed with `"file": null`** (14 maps with more than 300 regions: US counties and congressional districts, Indian districts and constituencies, UK constituencies, Dutch, Chilean, Colombian and Indonesian municipalities, Canadian ridings, French arrondissements) have no bundled region list, and a link can't carry that many regions anyway. Don't guess their region names. Say the map exists on createmymaps.com, where Build with AI (createmymaps.com/ai) or the Create My Maps connector handles it, and offer the closest bundled map right away (US states instead of counties, Indian states instead of constituencies).
 
 **If exact figures would need heavy processing** (for example, adding up hundreds of records by county) and you can't do it, still make the map. Use the best figures you can reasonably get, label them clearly as estimates in your reply, and offer to rebuild the map from exact data. A clearly labeled estimated map is more useful than no map.
 
@@ -53,6 +53,6 @@ This skill ships with the full map catalog in this skill's folder: 463 maps and 
 
 ## Files
 
-- `references/link-format.md`: the link format, with an example for each mode and the import-file format for very large maps. Read it before writing your first link.
-- `references/catalog.json`: every map, one per line, with its id, label, category, region count and regions file.
-- `references/regions/*.json`: the regions of every map as `[id, name]` pairs, one per line, grouped by category. India is split over three files.
+- `references/link-format.md`: the link format, with an example for each mode. Read it before writing your first link.
+- `references/catalog.json`: every map, one per line, with its id, label, category, region count and regions file (`null` for the maps over 300 regions).
+- `references/regions/*.json`: the regions of every bundled map as `[id, name]` pairs, one per line, grouped by category. Some categories are split over several files.

@@ -1,10 +1,10 @@
 # Create My Maps for Claude and ChatGPT
 
-Ask Claude for a map and get a link that opens it finished on [createmymaps.com](https://createmymaps.com). For example: "map India's population by state", "color the 2024 US election by winner", or "shade Europe by GDP per capita". You can then edit the map and export it as PNG, SVG or PDF.
+Ask Claude for a map and get a link that opens it finished on [createmymaps.com](https://createmymaps.com). For example: "map India's population by state", "color the 2024 US election by winner", or "shade Europe by GDP per capita". You can then edit the map and export it as PNG or SVG.
 
 ## What it covers
 
-- 463 maps, including the world, continents, countries, US states and counties, Indian states, assembly and parliamentary constituencies, and a few fictional worlds for fan maps.
+- 517 maps, including the world (standard and equal-area), continents, countries, US states, Indian states, UK and European regions, historical maps of the world by year, physical maps (deserts, mountain ranges) and a few fictional worlds for fan maps.
 - Four coloring styles: categories (for example election winners), gradients (for example population), threshold rules (for example percentage bands) and flat colors.
 - Titles, legends, descriptions, region labels, 16 color themes, and one or more cited sources.
 - Up to three insight callouts printed on the map beside the regions they describe, and marker pins.
@@ -15,11 +15,11 @@ The same plugin works in Claude (`.claude-plugin/plugin.json`) and ChatGPT (`plu
 
 Install the plugin from Claude's directory ([Create My Maps](https://claude.ai/customize/plugins/id/93246a5d-9ba3-4b63-960e-f19a64accc63%40anthropic-plugin-directory?via=directory)), then type `/createmap` or just ask Claude for a map in plain words. You can provide your own data, or ask Claude to research or estimate it. Claude picks the right map, matches every name to the exact regions, and replies with a link plus a short note on anything it couldn't match or had to estimate.
 
-For very large maps (hundreds of districts or counties with data), the link would be too long, so Claude gives you a CSV file instead. Open createmymaps.com/app and use Import → Import Excel data.
+Fourteen maps with more than 300 regions (US counties, Indian and UK constituencies, Dutch and Chilean municipalities and the like) are listed, but their region lists are not bundled, to keep the plugin small. For those, use Build with AI on createmymaps.com or the Create My Maps connector (createmymaps.com/ai).
 
 ## Data
 
-The plugin itself sends nothing anywhere. It contains only instructions and the bundled map catalog and region lists (Markdown and JSON); there is no code, and it stores no data. Claude's only output is a link, or for very large maps a CSV file you import yourself.
+The plugin itself sends nothing anywhere. It contains only instructions and the bundled map catalog and region lists (Markdown and JSON); there is no code, and it stores no data. Claude's only output is a link.
 
 The map's contents are carried in the link's `#` fragment, which browsers don't send to servers. When you open the link, createmymaps.com builds the map in your browser. From then on, the site's own practices apply as for any visitor: it records anonymous usage analytics (including that the visit came from Claude), and if you export or share a map, it saves a copy of that map on its server. See the site's [privacy policy](https://createmymaps.com/privacy) and [terms](https://createmymaps.com/terms).
 
