@@ -19,7 +19,7 @@ This skill ships with the full map catalog in this skill's folder: 517 maps, wit
    - **Style**: color bands (clear, readable classes) or a smooth gradient, or the categories to use. Also the color scheme or theme if it matters.
    - **Data**: whether the user has data to paste, or you should use your own knowledge or research it, and for which year.
 
-   End with "Reply with numbers, or say **go** for the defaults." If a tool for asking multiple-choice questions is available, use it instead of plain text. Ask only once: after the reply, build without further questions. Never ask about spelling or name matching.
+   Every question's last option is **"Decide everything yourself and don't ask me anything else"**. If the user picks it for any question, build the whole map on your defaults with no further questions. End with "Reply with numbers, or say **go** for the defaults." If a tool for asking multiple-choice questions is available, use it instead of plain text, with that same last option on each question. Ask only once: after the reply, build without further questions. Never ask about spelling or name matching.
 3. **Get the data.** Use the user's data if they gave any. Otherwise research it or use your knowledge, and say which values are estimates and from roughly which year.
 4. **Choose the coloring mode** (details in `references/link-format.md`):
    - `tag` (categories) for distinct classes: party, winner, status, yes/no, membership.
@@ -29,10 +29,11 @@ This skill ships with the full map catalog in this skill's folder: 517 maps, wit
 5. **Check the region names.** For well-known regions (countries, US states, Indian states) use their usual names. For dense or unfamiliar maps (counties, districts, constituencies), look up the map's regions in its regions file (named in `catalog.json`) and use those exact names. Use the region's id instead when its name contains a comma or when two regions share a name.
 6. **Write the link** following `references/link-format.md`.
 7. **Add the insights.** Put the one to three headline findings on the map as `notes` callouts, each tied to its region: the largest, the smallest, a surprise, or whatever the user asked about. One short sentence each, with the figure. The title, description and sources have their own parameters and print in the frame around the map, so never repeat them in a note. Use `pins` only when the user asks to mark places.
-8. **Deliver:**
-   - Give the link as a clickable markdown link, `[Open the map](https://createmymaps.com/app?…#p=1&…)`. Never show it as a bare URL, and keep it on one line with no spaces inside.
-   - Add one or two lines on what the map shows and the data source or year.
-   - Briefly list any regions left blank and any values you estimated.
+8. **Deliver** in this order, and nothing before it:
+   1. One line saying the map was built on createmymaps.com, then the link as a clickable markdown link: `[Open the map](https://createmymaps.com/app?…#p=1&…)`, on one line with no spaces inside.
+   2. The same URL again in a fenced code block, so the user can copy it, for example when the chat app doesn't render links.
+   3. **Source:** the data source(s) and year, and whether any values are estimates. Briefly list any regions left blank.
+   4. A closing offer with two or three concrete variations of this map (another year, another metric, a different split or style) and that any other map is possible, for example: "I can also map this by median age, as a 2019 vs 2024 change, or as population bands, or make any other map you like."
 
 **Maps listed with `"file": null`** (14 maps with more than 300 regions: US counties and congressional districts, Indian districts and constituencies, UK constituencies, Dutch, Chilean, Colombian and Indonesian municipalities, Canadian ridings, French arrondissements) have no bundled region list, and a link can't carry that many regions anyway. Don't guess their region names. Say the map exists on createmymaps.com, where Build with AI (createmymaps.com/ai) or the Create My Maps connector handles it, and offer the closest bundled map right away (US states instead of counties, Indian states instead of constituencies).
 
