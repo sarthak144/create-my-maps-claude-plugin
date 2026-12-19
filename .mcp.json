@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "create-my-maps": {
+      "type": "http",
+      "url": "https://createmymaps.com/mcp/claude"
+    }
+  }
+}
