@@ -1,7 +1,7 @@
 {
-"bermuda": ["St. George's Town","Smiths","Devonshire","City of Hamilton","St. George's","Hamilton","Pembroke","Paget","Warwick","Southampton","Sandys"],
-"canada": ["Alberta","British Columbia","Manitoba","New Brunswick","Newfoundland and Labrador","Nova Scotia","Northwest Territories","Nunavut","Ontario","Prince Edward Island","Quebec","Saskatchewan","Yukon"],
-"greenland": ["Northeast Greenland National Park","Qeqqata","Sermersooq","Kujalleq","Qeqertalik","Avannaata"],
-"mexico": ["Aguascalientes","Baja California","Baja California Sur","Campeche","Chiapas","Chihuahua","Coahuila","Colima","Distrito Federal","Durango","Guanajuato","Guerrero","Hidalgo","Jalisco","México","Michoacán","Morelos","Nayarit","Nuevo León","Oaxaca","Puebla","Querétaro","Quintana Roo","San Luis Potosí","Sinaloa","Sonora","Tabasco","Tamaulipas","Tlaxcala","Veracruz","Yucatán","Zacatecas"],
-"st-pierre-miquelon": ["Miquelon-Langlade","Saint-Pierre"]
+"bermuda": "St. George's Town|Smiths|Devonshire|City of Hamilton|St. George's|Hamilton|Pembroke|Paget|Warwick|Southampton|Sandys",
+"canada": "Alberta|British Columbia|Manitoba|New Brunswick|Newfoundland and Labrador|Nova Scotia|Northwest Territories|Nunavut|Ontario|Prince Edward Island|Quebec|Saskatchewan|Yukon",
+"greenland": "Northeast Greenland National Park|Qeqqata|Sermersooq|Kujalleq|Qeqertalik|Avannaata",
+"mexico": "Aguascalientes|Baja California|Baja California Sur|Campeche|Chiapas|Chihuahua|Coahuila|Colima|Distrito Federal|Durango|Guanajuato|Guerrero|Hidalgo|Jalisco|México|Michoacán|Morelos|Nayarit|Nuevo León|Oaxaca|Puebla|Querétaro|Quintana Roo|San Luis Potosí|Sinaloa|Sonora|Tabasco|Tamaulipas|Tlaxcala|Veracruz|Yucatán|Zacatecas",
+"st-pierre-miquelon": "Miquelon-Langlade|Saint-Pierre"
 }

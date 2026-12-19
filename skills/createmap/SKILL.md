@@ -28,7 +28,7 @@ This skill ships with the full map catalog in this skill's folder: 500+ maps, wi
    - `number` (gradient) for continuous quantities: population, GDP, rates, percentages.
    - `logic` (threshold rules) for fixed bands or tiers, such as "above 50% = green".
    - `flat` when the user picks each region's color themselves.
-5. **Check the region names.** For well-known regions (countries, US states, Indian states) use their usual names. For dense or unfamiliar maps (counties, districts, constituencies), look up the map's regions in its regions file (named in `catalog.json`) and use those exact names. A region listed there as `{"id": …, "name": …}` goes into the link by its id.
+5. **Check the region names.** For well-known regions (countries, US states, Indian states) use their usual names. For dense or unfamiliar maps (counties, districts, constituencies), look up the map's regions in its regions file (named in `catalog.json`) and use those exact names. A region listed there as `Name=ID` goes into the link by its ID.
 6. **Write the link** following `references/link-format.md`.
 7. **Add the insights.** Put the one to three headline findings on the map as `notes` callouts, each tied to its region: the largest, the smallest, a surprise, or whatever the user asked about. One short sentence each, with the figure. The title, description and sources have their own parameters and print in the frame around the map, so never repeat them in a note. Use `pins` only when the user asks to mark places (their labels print beside them), and `texts` for a few words on a few regions.
 8. **Choose the look** from the request's words (parameters in `references/link-format.md`):
@@ -68,5 +68,5 @@ This skill ships with the full map catalog in this skill's folder: 500+ maps, wi
 ## Files
 
 - `references/link-format.md`: the link format, with an example for each mode. Read it before writing your first link.
-- `references/catalog.json`: every map, one per line, with its id, label, category, region count and regions file (`null` for the maps over 300 regions).
-- `references/regions/*.json`: the regions of every bundled map, one map per line: the map id, then its region names in order. A region written as `{"id": …, "name": …}` must go into the link by its id (its name has a comma or a special character, or another region shares it). Files are grouped by category; some categories are split over several files.
+- `references/catalog.json`: every map, one per line, with its id, label, category, region count and regions file: `"file": "india-2"` means `references/regions/india-2.json` (`null` for the maps over 300 regions).
+- `references/regions/*.json`: the regions of every bundled map, one map per line: the map id, then its region names in order, separated by `|`. A region written as `Name=ID` must go into the link by its ID (its name has a comma or a special character, or another region shares it). Files are grouped by category; some categories are split over several files.

@@ -1,15 +1,15 @@
 {
-"american-samoa": ["Western","Swains Island","Rose Atoll","Manu'a","Eatern"],
-"australia": ["Northern Territory","Western Australia","Australian Capital Territory","New South Wales","South Australia","Victoria","Queensland","Tasmania"],
-"cocos-keeling": ["Cocos (Keeling) Islands"],
-"fiji-east": ["Northern","Eastern"],
-"fiji-west": ["Northern","Eastern","Rotuma","Western","Central"],
-"french-polynesia": ["Windward Islands","Marquesas Islands","Austral Islands","Leeward Islands","Tuāmotu-Gambier"],
-"guam": ["Agana Heights","Agat","Asan","Barrigada","Chalan Pago-Ordot","Dededo","Hagåtña","Inarajan","Mangilao","Merizo","Mongmong-Toto-Maite","Piti","Santa Rita","Sinajana","Talofofo","Tamuning","Umatac","Yigo","Yona"],
-"new-zealand": ["Auckland","Bay of Plenty","Canterbury","Chatham Islands Territory","Gisborne District","Hawke's Bay","Marlborough District","Manawatu-Wanganui","Nelson City","Northland","Otago","Southland","Tasman District","Taranaki","Waikato","Wellington","West Coast"],
-"northern-mariana": ["Rota","Saipan","Tinian","Northern Islands"],
-"nsw-electoral-districts": ["Pittwater","Fairfield","Maroubra","Ryde","Coffs Harbour","Drummoyne","Cabramatta","Wahroonga","Terrigal","Liverpool","Cronulla","Strathfield","Canterbury","Epping","Penrith","Kiama","South Coast","Holsworthy","Hornsby","Oatley","The Entrance","Miranda","Heathcote","Swansea","Mount Druitt","Blacktown","Gosford","Rockdale","Kogarah","Summer Hill","North Shore","Lane Cove","Auburn","Tamworth","Granville","Prospect","Shellharbour","Wyong","Macquarie Fields","Bega","Davidson","Willoughby","East Hills","Bankstown","Hawkesbury","Oxley","Charlestown","Lake Macquarie","Riverstone","Londonderry","Port Macquarie","Myall Lakes","Sydney","Balmain","Murray","Albury","Manly","Wakehurst","Badgerys Creek","Clarence","Blue Mountains","Coogee","Vaucluse","Tweed","Maitland","Campbelltown","Wallsend","Cessnock","Parramatta","Winston Hills","Kellyville","Castle Hill","Wagga Wagga","Cootamundra","Ballina","Heffron","Newtown","Newcastle","Wollondilly","Monaro","Keira","Wollongong","Barwon","Goulburn","Bathurst","Lismore","Northern Tablelands","Camden","Leppington","Dubbo","Orange","Upper Hunter","Port Stephens"],
-"samoa": ["A'ana","Aiga-i-le-Tai","Atua","Fa'asaleleaga","Gaga'emauga","Gagaifomauga","Palauli","Satupa'itea","Tuamasaga","Va'a-o-Fonoti","Vaisigano"],
-"solomon-islands": ["Central","Choiseul","Guadalcanal","Capital Territory","Isabel","Makira-Ulawa","Malaita","Rennell and Bellona","Temotu","Western"],
-"vanuatu": ["Torba","Sanma","Penama","Malampa","Shefa","Tafea"]
+"american-samoa": "Western|Swains Island|Rose Atoll|Manu'a|Eatern",
+"australia": "Northern Territory|Western Australia|Australian Capital Territory|New South Wales|South Australia|Victoria|Queensland|Tasmania",
+"cocos-keeling": "Cocos (Keeling) Islands",
+"fiji-east": "Northern|Eastern",
+"fiji-west": "Northern|Eastern|Rotuma|Western|Central",
+"french-polynesia": "Windward Islands|Marquesas Islands|Austral Islands|Leeward Islands|Tuāmotu-Gambier",
+"guam": "Agana Heights|Agat|Asan|Barrigada|Chalan Pago-Ordot|Dededo|Hagåtña|Inarajan|Mangilao|Merizo|Mongmong-Toto-Maite|Piti|Santa Rita|Sinajana|Talofofo|Tamuning|Umatac|Yigo|Yona",
+"new-zealand": "Auckland|Bay of Plenty|Canterbury|Chatham Islands Territory|Gisborne District|Hawke's Bay|Marlborough District|Manawatu-Wanganui|Nelson City|Northland|Otago|Southland|Tasman District|Taranaki|Waikato|Wellington|West Coast",
+"northern-mariana": "Rota|Saipan|Tinian|Northern Islands",
+"nsw-electoral-districts": "Pittwater|Fairfield|Maroubra|Ryde|Coffs Harbour|Drummoyne|Cabramatta|Wahroonga|Terrigal|Liverpool|Cronulla|Strathfield|Canterbury|Epping|Penrith|Kiama|South Coast|Holsworthy|Hornsby|Oatley|The Entrance|Miranda|Heathcote|Swansea|Mount Druitt|Blacktown|Gosford|Rockdale|Kogarah|Summer Hill|North Shore|Lane Cove|Auburn|Tamworth|Granville|Prospect|Shellharbour|Wyong|Macquarie Fields|Bega|Davidson|Willoughby|East Hills|Bankstown|Hawkesbury|Oxley|Charlestown|Lake Macquarie|Riverstone|Londonderry|Port Macquarie|Myall Lakes|Sydney|Balmain|Murray|Albury|Manly|Wakehurst|Badgerys Creek|Clarence|Blue Mountains|Coogee|Vaucluse|Tweed|Maitland|Campbelltown|Wallsend|Cessnock|Parramatta|Winston Hills|Kellyville|Castle Hill|Wagga Wagga|Cootamundra|Ballina|Heffron|Newtown|Newcastle|Wollondilly|Monaro|Keira|Wollongong|Barwon|Goulburn|Bathurst|Lismore|Northern Tablelands|Camden|Leppington|Dubbo|Orange|Upper Hunter|Port Stephens",
+"samoa": "A'ana|Aiga-i-le-Tai|Atua|Fa'asaleleaga|Gaga'emauga|Gagaifomauga|Palauli|Satupa'itea|Tuamasaga|Va'a-o-Fonoti|Vaisigano",
+"solomon-islands": "Central|Choiseul|Guadalcanal|Capital Territory|Isabel|Makira-Ulawa|Malaita|Rennell and Bellona|Temotu|Western",
+"vanuatu": "Torba|Sanma|Penama|Malampa|Shefa|Tafea"
 }

@@ -41,7 +41,7 @@ https://createmymaps.com/app?utm_source=claude&utm_medium=plugin&utm_campaign=cr
 
 - **Spaces** become `+`: `title=Population+by+state`.
 - **Never** put `#`, `%`, `&` or `=` inside a value. They break the link. Write "pct" instead of "%", and "and" instead of "&".
-- **Region names:** use the region's usual name or its exact name from the regions file. Small spelling slips are fine, because the app matches names leniently. A region that the regions file lists as `{"id": …, "name": …}` must be written by its id instead (its name has a comma or a special character, or another region shares it).
+- **Region names:** use the region's usual name or its exact name from the regions file. Small spelling slips are fine, because the app matches names leniently. A region that the regions file lists as `Name=ID` must be written by its ID instead (its name has a comma or a special character, or another region shares it).
 - **Colors** are 6-digit hex without `#`: `CC3433`.
 - **Numbers** are plain: `52.3`, not `52.3%` or `1,200`.
 - **Notes, pins and texts** use `|` between entries and `:` after the region name; `stats` and `zoom` use `|` between entries. Their text may contain commas but never `|`, `#`, `%`, `&` or `=`. Keep each note to one short sentence.
