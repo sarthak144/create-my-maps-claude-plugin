@@ -18,7 +18,7 @@ The same plugin works in Claude (`.claude-plugin/plugin.json`) and ChatGPT (`plu
 
 Install the plugin from Claude's directory ([Create My Maps](https://claude.ai/customize/plugins/id/93246a5d-9ba3-4b63-960e-f19a64accc63%40anthropic-plugin-directory?via=directory)), then type `/createmap` or just ask Claude for a map in plain words. You can provide your own data, or ask Claude to research or estimate it. Claude picks the right map, matches every name to the exact regions, and replies with a link plus a short note on anything it couldn't match or had to estimate.
 
-The largest maps, those with more than 300 regions (US counties, Indian and UK constituencies, German, Turkish and Thai districts, Nigerian and Australian local government areas and the like), are listed, but their region lists are not bundled, to keep the plugin small. For those, Claude can use the separate Create My Maps connector from the Claude directory (claude.ai/directory/create-my-maps), whose tools match region names on the server and store large maps behind a short link; without it, Claude points you to Build with AI on createmymaps.com.
+The largest maps (US counties, Indian districts and UK constituencies, German, Turkish and Thai districts, Nigerian and Australian local government areas and the like), the US county maps by state and the Indian constituency maps from before 2008 are listed, but their region lists are not bundled, to keep the plugin small. For those, Claude can use the separate Create My Maps connector from the Claude directory (claude.ai/directory/create-my-maps), whose tools match region names on the server and store large maps behind a short link; without it, Claude points you to Build with AI on createmymaps.com.
 
 ## Data
 

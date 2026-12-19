@@ -114,4 +114,4 @@ It takes no other parameters. Example:
 
 ## Maps without a regions file
 
-Maps listed with `"file": null` in `catalog.json` have more than 300 regions. Don't write links for them: the link would be too long and their region names are not bundled. SKILL.md says what to offer instead.
+Maps listed with `"file": null` in `catalog.json` have no bundled region list (the largest maps, US counties by state and the pre-2008 Indian constituency sets). Don't write links for them: their region names are not bundled, and the big ones would make the link too long anyway. SKILL.md says what to offer instead.
